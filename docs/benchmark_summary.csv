@@ -1,0 +1,13 @@
+,nettoyage 20,sans nettoyage
+ateliers,50.0,50.0
+prouves_optimaux,7.0,34.0
+retard_fcfs,2354.88,1510.36
+retard_edd,1493.02,735.54
+retard_cpsat,794.12,367.22
+gain_median_vs_fcfs,66.55,77.05
+gain_min_vs_fcfs,41.8,49.3
+gain_max_vs_fcfs,80.6,98.7
+gain_median_vs_edd,48.05,51.349999999999994
+makespan_fcfs,853.22,732.4
+makespan_cpsat,837.42,753.4
+secondes_median,30.3,9.975
