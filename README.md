@@ -1,5 +1,7 @@
 # Job Shop Scheduler : ordonnancer un atelier pour livrer à l'heure
 
+**Français** | [English](README.en.md) | [日本語](README.ja.md)
+
 **Retard total réduit de 78 % face à « premier arrivé, premier servi »** sur l'instance classique
 `la01` (10 commandes, 5 machines) : 1 149 → 252, optimum prouvé en quelques secondes,
 et 3 commandes en retard au lieu de 6.
